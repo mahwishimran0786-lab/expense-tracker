@@ -1,0 +1,72 @@
+* {
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.container {
+  background: #ffffff;
+  padding: 20px;
+  width: 400px;
+  border-radius: 20px;
+  border: 2px solid red;
+}
+
+h2,
+h3 {
+  text-align: center;
+}
+
+.summary {
+  border: 2px solid greenyellow;
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.income {
+  color: green;
+  border: 2px solid black;
+}
+
+.expense {
+  border: 2px solid yellow;
+  color: red;
+}
+
+form {
+  border: 2px solid orange;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+form input {
+  padding: 8px;
+  margin: 10px 0px;
+}
+
+form button {
+  padding: 8px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin: 5px 0;
+}
