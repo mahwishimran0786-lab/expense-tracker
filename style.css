@@ -14,7 +14,6 @@ body {
   padding: 20px;
   width: 400px;
   border-radius: 20px;
-  border: 2px solid red;
 }
 
 h2,
@@ -23,7 +22,6 @@ h3 {
 }
 
 .summary {
-  border: 2px solid greenyellow;
   display: flex;
   justify-content: space-around;
   margin: 20px 0;
@@ -31,16 +29,13 @@ h3 {
 
 .income {
   color: green;
-  border: 2px solid black;
 }
 
 .expense {
-  border: 2px solid yellow;
   color: red;
 }
 
 form {
-  border: 2px solid orange;
   display: flex;
   justify-content: center;
   flex-direction: column;
